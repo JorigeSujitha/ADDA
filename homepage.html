@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon-like Header</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <style>
+        /* Internal CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgb(230, 219, 206);
+        }
+
+        header {
+            background-color: #232f3e;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        header .menu-icon {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        header .logo img {
+            height: 50px;
+        }
+
+        header nav {
+            display: flex;
+            align-items: center;
+        }
+
+        header nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 1rem;
+        }
+
+        header nav ul li {
+            margin: 0;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        header .search-bar {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 0.5rem;
+            border-radius: 5px;
+            flex-grow: 1;
+            margin: 0 1rem;
+        }
+
+        header .search-bar input {
+            border: none;
+            padding: 0.5rem;
+            width: 100%;
+        }
+
+        header .search-bar button {
+            background-color: #febd69;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+        }
+
+        .btn-outline-primary {
+            color: white;
+            border-color: white;
+        }
+
+        .btn-outline-primary:hover {
+            color: #232f3e;
+            background-color: #febd69;
+            border-color: #febd69;
+        }
+        .navbar {
+            background-color: #455262;
+            display: flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            color: white;
+        }
+
+        .navbar .menu-icon {
+            font-size: 1.5rem;
+            cursor: pointer;
+            margin-right: 1rem;
+        }
+
+        .navbar .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-grow: 1;
+        }
+
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .navbar .shop-now {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .navbar .shop-now img {
+            height: 20px;
+        }
+
+        .navbar .shop-now span {
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .navbar .shop-now i {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        
+        <div class="logo"><img src="logo4.png" alt="logo"></div>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+        <nav>
+            <ul>
+                <li><button type="button" class="btn btn-outline-primary">Home</button></li>
+                <li><button type="button" class="btn btn-outline-primary">Services</button></li>
+                <li><button type="button" class="btn btn-outline-primary">Features</button></li>
+                <li><button type="button" class="btn btn-outline-primary">Contact Us</button></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <div class="navbar">
+            <div class="menu-icon">
+                <i class="fas fa-bars" id="menu"></i>
+                
+            </div>
+            <div class="nav-links">
+                <a href="#mxplayer" >Climate Change  </a>
+                <a href="#sell" >Resource Scarcity 
+                </a>
+                <a href="#bestsellers">Biodiversity Loss 
+                </a>
+                <a href="#deals" id="cards2">Global Health Pandemics 
+                </a>
+                <a href="#mxplayer" id="cards"> Cybersecurity Threats 
+                </a>
+                <a href="#mxplayer" id="cards">Artificial Intelligence Ethics 
+                </a>
+                <a href="#mxplayer" id="cards"> Social Inequality 
+                </a>
+                <a href="#mxplayer" id="cards">Political Instability 
+                </a>
+                <a href="#mxplayer" id="cards">Migration and Displacement 
+                </a>
+                <a href="#mxplayer" id="cards">Aging Population 
+                </a>
+                <a href="#mxplayer" id="cards">Automation and Job Loss 
+                </a>
+                <a href="#mxplayer" id="cards">Global Energy Transition 
+                </a>
+                <a href="#mxplayer" id="cards"> Food Security 
+                </a>
+                <a href="#mxplayer" id="cards"> Mental Health Crisis 
+                </a>
+                <a href="#mxplayer" id="cards">Global Poverty  </a>
+                <a href="#mxplayer" id="cards">Geopolitical Tensions 
+                </a>
+                <a href="#mxplayer" id="cards">Space Exploration and Militarization  </a>
+            </div>
+            
+        </div>
+    </section>
+    <section>
+        <video autoplay muted loop>
+            <source src="Development.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+    <script>
+        document.getElementById('scroll-left').addEventListener('click', function() {
+    document.getElementById('scrollable-content').scrollBy({
+        top: 0,
+        left: -100, // Scroll left by 100 pixels
+        behavior: 'smooth' // Smooth scroll
+    });
+});
+
+document.getElementById('scroll-right').addEventListener('click', function() {
+    document.getElementById('scrollable-content').scrollBy({
+        top: 0,
+        left: 100, // Scroll right by 100 pixels
+        behavior: 'smooth' // Smooth scroll
+    });
+});
+
+        const menu = document.getElementById("menu");
+        menu.addEventListener("click" , () => {
+            location.href = "Aside.html";
+        })
+
+        const cards = document.getElementById("cards");
+        cards.addEventListener("click" , () => {
+            location.href = "Cards.html";
+        })
+
+        
+        const cards2 = document.getElementById("cards2");
+        cards2.addEventListener("click" , () => {
+            location.href = "Cards2.html";
+        })
+        // JavaScript for interactivity (e.g., search functionality, cart counter)
+        document.querySelector('.search-bar button').addEventListener('click', function() {
+            alert('Search functionality not implemented');
+        });
+
+        // Placeholder for cart item count update
+        function updateCartCount(count) {
+            document.querySelector('.cart span:last-child').textContent = count;
+        }
+
+        // Example usage
+        updateCartCount(3);
+        
+
+        
+    </script>
+</body>
+</html>

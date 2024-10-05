@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        GeoPolitical Tensions
+    </header>
+
+    <div class="container">
+        <h2>The Threat of  GeoPolitical Tensions</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://th.bing.com/th/id/OIP.wKaslinhiQUvDRpaU1EvVwHaE8?rs=1&pid=ImgDetMain">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>The threat of geopolitical tensions is becoming increasingly pronounced as nations compete for global influence and resources. These tensions can lead to conflicts over territorial claims, trade disputes, and strategic dominance. The rise of nationalism and protectionist policies further exacerbates these issues, disrupting international cooperation and economic stability.
+
+                </p>
+
+                <p>Moreover, the competition for technological and military supremacy fuels an arms race, raising the stakes of potential confrontations. Cybersecurity threats, espionage, and interference in domestic affairs of other countries add to the complexity. To address these challenges, diplomatic efforts and international agreements are crucial in maintaining peace and fostering global collaboration.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>A notable fact about geopolitical tensions is that the South China Sea dispute involves multiple countries, including China, Vietnam, the Philippines, Malaysia, and Brunei, all claiming overlapping territories. This region is strategically important due to its significant shipping lanes, rich fishing grounds, and potential oil and gas reserves, making it a focal point of geopolitical conflict and military presence.</p>
+        </div>
+
+        <h2>Effects of  GeoPolitical Tensions</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Geopolitical tensions are having significant effects on the global landscape. Some of these impacts include:</p>
+                <ul>
+                    <li>Increased military spending as nations invest in defense capabilities</li>
+                    <li>Heightened risks of armed conflict and regional instability</li>
+                    <li>Disruption of international trade due to sanctions and trade wars</li>
+                    <li> Erosion of global cooperation on pressing issues like climate change and health pandemics
+
+                    </li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://images.cnbctv18.com/wp-content/uploads/2021/07/economy-1019x573.jpg?impolicy=website&width=500px&height=300px">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://mumleyscience.weebly.com/uploads/2/2/1/1/22119250/competition_orig.jpg">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>1.  Resource Competition </h1>
+                <ul>
+                    <li><b>Water Scarcity :  </b>Competition for freshwater resources may intensify, particularly in regions experiencing climate change impacts, leading to conflicts between countries.</li>
+                    <li> <b> Energy Resources : </b>As countries transition to renewable energy, tensions over fossil fuel reserves and critical minerals (e.g., lithium, cobalt) needed for clean technologies may arise.</li>
+                    
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>2.  Power Dynamics  </h1>
+                <ul>
+                    <li><b> Rise of China :  </b>China's growing economic and military influence may lead to heightened tensions with the United States and its allies, especially in the Asia-Pacific region.</li>
+                    <li><b> Emerging Powers : </b>Other nations, such as India and Brazil, may seek greater influence, leading to shifts in traditional power structures and alliances.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://assets.isu.pub/document-structure/200319182834-92c085a74865d75d43a6f3c40f711101/v1/fa94931279b5e719c97e29eca5a0213c.jpg" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://futureskillsprime.in/sites/default/files/inline-images/iStock-1174366497.jpg" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3.  Cybersecurity and Information Warfare  </h1>
+                <ul>
+                    <li><b> Cyber Attacks : </b> Increased reliance on technology makes nations vulnerable to cyber warfare, which could target critical infrastructure and disrupt economies. </li>
+                    <li> <b>Misinformation Campaigns : </b>The spread of disinformation can undermine public trust in institutions and fuel domestic and international tensions.
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>4.  Regional Conflicts </h1>
+                <ul>
+                    <li><b>  Middle East Instability : </b>  Ongoing conflicts, including those involving Iran, Israel, and various non-state actors, may continue to destabilize the region and affect global energy markets.</li>
+                    <li><b> Eastern Europe and Russia : </b>: Tensions in Eastern Europe, particularly related to Ukraine and NATO's eastern expansion, could lead to military confrontations or economic sanctions.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://th.bing.com/th/id/OIP.sc819c1BIq04mJEhmwaeawHaEK?rs=1&pid=ImgDetMain">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://i.guim.co.uk/img/media/b3dd6243f1b316f91ebbb8efd27b691f3cf98e7b/0_301_4512_2707/master/4512.jpg?width=1020&quality=45&auto=format&fit=max&dpr=2&s=df0ca0041cfcd809e8bbb473dcffefa8">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 5.  Climate Change and Migration </h1>
+                <ul>
+                    <li><b>Climate Refugees :  </b> As climate change impacts worsen, large-scale migration may lead to tensions in host countries, straining resources and social cohesion.</li>
+                    <li> <b>  Competition for Arable Land :  </b>Changing climate conditions may lead to disputes over fertile land, particularly in regions like Sub-Saharan Africa and Southeast Asia.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

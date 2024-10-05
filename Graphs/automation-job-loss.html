@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automation and Job Loss: 2024 vs 2030</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .chart-row {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+        .chart-container {
+            width: 45%;
+        }
+        .chart-container {
+    width: 40%;  /* Reduce the width of the chart containers */
+    height: 400px;  /* Reduce the height */
+}
+    </style>
+</head>
+<body>
+    <h1>Automation and Job Loss: 2024 vs 2030</h1>
+
+    <!-- Pie Charts Row -->
+    <h2>Pie Charts</h2>
+    <div class="chart-row">
+        <div class="chart-container">
+            <h3>2024</h3>
+            <canvas id="pieChart2024"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>2030</h3>
+            <canvas id="pieChart2030"></canvas>
+        </div>
+    </div>
+
+    <!-- Bar Charts Row -->
+    <h2>Bar Charts</h2>
+    <div class="chart-row">
+        <div class="chart-container">
+            <h3>2024</h3>
+            <canvas id="barChart2024"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>2030</h3>
+            <canvas id="barChart2030"></canvas>
+        </div>
+    </div>
+
+    <!-- Area Charts Row -->
+    <h2>Area Charts</h2>
+    <div class="chart-row">
+        <div class="chart-container">
+            <h3>2024</h3>
+            <canvas id="areaChart2024"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>2030</h3>
+            <canvas id="areaChart2030"></canvas>
+        </div>
+    </div>
+
+    <script>
+        // 2024 Data (Higher job loss in 2024)
+        const sectors2024 = ['Technology', 'Manufacturing', 'Retail', 'Healthcare'];
+        const jobLoss2024 = [30, 40, 25, 20]; // 2024 data
+
+        // Pie Chart for 2024
+        const pieCtx2024 = document.getElementById('pieChart2024').getContext('2d');
+        new Chart(pieCtx2024, {
+            type: 'pie',
+            data: {
+                labels: sectors2024,
+                datasets: [{
+                    data: jobLoss2024,
+                    backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0']
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+
+        // Bar Chart for 2024
+        const barCtx2024 = document.getElementById('barChart2024').getContext('2d');
+        new Chart(barCtx2024, {
+            type: 'bar',
+            data: {
+                labels: sectors2024,
+                datasets: [{
+                    label: 'Job Loss (%) in 2024',
+                    data: jobLoss2024,
+                    backgroundColor: '#FF6384'
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+
+        // Area Chart for 2024
+        const areaCtx2024 = document.getElementById('areaChart2024').getContext('2d');
+        new Chart(areaCtx2024, {
+            type: 'line',
+            data: {
+                labels: sectors2024,
+                datasets: [{
+                    label: 'Job Loss Trend in 2024',
+                    data: jobLoss2024,
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+
+        // 2030 Data (Lower job loss in 2030)
+        const sectors2030 = ['Technology', 'Manufacturing', 'Retail', 'Healthcare'];
+        const jobLoss2030 = [15, 20, 10, 5]; // Improvement in 2030 data
+
+        // Pie Chart for 2030
+        const pieCtx2030 = document.getElementById('pieChart2030').getContext('2d');
+        new Chart(pieCtx2030, {
+            type: 'pie',
+            data: {
+                labels: sectors2030,
+                datasets: [{
+                    data: jobLoss2030,
+                    backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0']
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+
+        // Bar Chart for 2030
+        const barCtx2030 = document.getElementById('barChart2030').getContext('2d');
+        new Chart(barCtx2030, {
+            type: 'bar',
+            data: {
+                labels: sectors2030,
+                datasets: [{
+                    label: 'Job Loss (%) in 2030',
+                    data: jobLoss2030,
+                    backgroundColor: '#36A2EB'
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+
+        // Area Chart for 2030
+        const areaCtx2030 = document.getElementById('areaChart2030').getContext('2d');
+        new Chart(areaCtx2030, {
+            type: 'line',
+            data: {
+                labels: sectors2030,
+                datasets: [{
+                    label: 'Job Loss Trend in 2030',
+                    data: jobLoss2030,
+                    backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+    </script>
+</body>
+</html>

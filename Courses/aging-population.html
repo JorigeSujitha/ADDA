@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aging-Population</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Aging-Population<
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Aging-Population</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/953843236/photo/families-and-weak-social-categories-welfare-concept-on-wooden-background.jpg?s=612x612&w=0&k=20&c=nJ9GLfLOqndvtwduO6DTWSuIreLBP5Y4UpiRJXvvyu4=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>The aging population is a significant demographic trend affecting countries worldwide, characterized by an increasing proportion of older individuals due to declining birth rates and longer life expectancy. As healthcare advancements enhance longevity, societies are witnessing a shift in age distribution, with a growing segment of the population reaching retirement age and beyond. </p>
+
+                <p>The impacts of an aging population extend beyond economic considerations; they also influence social dynamics and intergenerational relationships. As families become smaller and children often relocate for work or education, older adults may experience isolation and loneliness, which can adversely affect their mental and physical well-being.</p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One significant fact about the aging population is that by 2050, it is projected that there will be approximately 2.1 billion people aged 60 years and older worldwide, nearly doubling from 1 billion in 2020. This demographic shift is expected to impact healthcare systems, social services, and economies globally, requiring countries to adapt to the needs and contributions of older adults.</p>
+        </div>
+
+        <h2>Effects of Aging Population</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>The aging population is already having significant effects on societies worldwide. Some of these impacts include:</p>
+                <ul>
+                    <li>Increased healthcare demands leading to higher medical costs and resource allocation for age-related conditions.</li>
+                    <li>Greater need for elderly care services, including home care and assisted living facilities, to support older adults.</li>
+                    <li>A shrinking workforce as the ratio of working-age individuals to retirees decreases, potentially straining economies.</li>
+                    <li>Changes in social services and pension systems to accommodate longer life expectancies and retirement periods.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1195854289/vector/vector-illustration-of-a-woman-shopping-with-electronic-payment-smartphone-person.jpg?s=612x612&w=0&k=20&c=Rr5xslPVsLe9Zq4Hxlztqt6tRB4_aeztSxUZvhszGUA=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1351036587/vector/aging-society-world-population-aging-problem-workforce-crisis-by-low-birth-rate-compare-to.jpg?s=612x612&w=0&k=20&c=8F69geLO6uHnkbcIMDZscQNCoZlkzHxk0xLzTAENfhQ=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 1. Increased Healthcare Costs</h1>
+                <ul>
+                    <li><b>Higher Medical Expenses:</b> Rising prevalence of chronic diseases such as diabetes and heart conditions requiring long-term treatment.
+                    </li>
+                    <li> <b>Increased Demand for Services:</b>More frequent hospital visits and extended stays due to age-related health issues.</li>
+                    <li><b>Higher Prescription Drug Costs: </b>Increased medication use leading to greater financial burdens on individuals and healthcare systems.</li>
+                    <li><b>Growth in Specialized Care: </b>Need for more specialists in geriatrics and related fields to cater to older patients.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Workforce Challenges</h1>
+                <ul>
+                    <li><b>  Labor Shortages: </b>Reduced number of working-age individuals leading to potential gaps in various sectors.</li>
+                    <li><b>Increased Age Discrimination: </b> Older workers facing challenges in employment due to biases against age.</li>
+                    <li><b>Higher Demand for Training: </b>Need for upskilling younger workers to fill roles traditionally held by older employees.</li>
+                    <li><b>Retirement of Skilled Workers: </b> Loss of valuable experience and knowledge as older employees retire.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1806417794/photo/a-mature-couple-doing-a-home-workout-they-are-stretching-their-legs.jpg?s=612x612&w=0&k=20&c=tMt8Gu-LqDtzLFk_m7FDjfsrIH39GV6Wvxlm2nQ3bWo=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1429716076/vector/the-old-man-is-holding-an-arrow-pointing-down-the-concept-of-problems-in-business-problems.jpg?s=612x612&w=0&k=20&c=R0FnC5noL6RHOfuINDAaBdNKNb60DndvsUaZP65yeCk=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>3. Economic Impact
+                </h1>
+                <ul>
+                    <li><b>Increased Pension Burdens:</b>Greater financial strain on pension systems as more people retire and live longer.</li>
+                    <li> <b>Changing Consumer Spending Patterns: </b>Older adults may shift spending habits, affecting market dynamics and product demand.</li>
+                    <li><b>Dependency Ratios: </b>Increasing number of retirees compared to workers, impacting economic productivity and growth.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 4. Social Services Demand</h1>
+                <ul>
+                    <li><b> Increased Need for Elderly Care Services: </b>  Greater demand for home care, nursing facilities, and community programs.</li>
+                    <li><b>Support for Caregivers: </b>Growing need for resources and support systems for family members caring for older adults.</li>
+                    <li><b> Expansion of Community Services: </b>Development of social programs aimed at improving the quality of life for seniors.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1345482604/photo/senior-people-talking-with-healthcare-workers-during-visit-in-retirement-home.jpg?s=612x612&w=0&k=20&c=V0Hyvk2qoTecVRRi6IF2fvVuY5IpK0LneHK6DAlibeo=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1688615095/vector/set-of-people-of-different-ages.jpg?s=612x612&w=0&k=20&c=Xen95uu7ozwmmlYUwKPkjQ2JM_M_Xq8Gnkl9gPzt630=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  5.Changes in Family Dynamics</h1>
+                <ul>
+                    <li><b>Shifts in Care Responsibilities:  </b> Younger generations may bear more responsibility for caring for aging relatives.</li>
+                    <li> <b>Impact on Family Structures: </b>Increased multigenerational households as families live together to provide support.
+                    </li>
+                    <li><b>Changes in Gender Roles:</b>Women may face additional burdens as primary caregivers, affecting their workforce participation.</li>
+                    <li><b>Potential for Family Stress:   </b>Emotional and financial strain on families trying to balance care for aging members with their own responsibilities.</li>
+                    
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

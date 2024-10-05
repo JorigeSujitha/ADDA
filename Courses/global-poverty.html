@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Global Poverty
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Global Poverty</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/922593814/photo/agronomist-consulting-with-farmer-outdoor-in-the-field.jpg?s=612x612&w=0&k=20&c=WHG4pVAkcrQeg8rqRQXRSV-TT7WRZtjnhJpKoPbgKQg=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Global poverty poses a significant threat to societal stability and economic growth worldwide. With over 700 million people living on less than $1.90 a day, the implications are profound. High poverty rates often lead to economic stagnation, as impoverished communities have limited purchasing power and are unable to contribute to local and global markets.</p>
+
+                <p>Moreover, global poverty has severe humanitarian consequences, including increased hunger, disease, and displacement. Millions suffer from malnutrition, leading to high rates of child mortality and limiting human capital development. The lack of basic services, such as clean water and healthcare, further compounds these issues, making impoverished populations more vulnerable to health crises and environmental shocks.</p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One significant fact about global poverty is that *as of 2021, approximately 689 million people worldwide were living on less than $1.90 a day, which is the international poverty line defined by the World Bank. This figure represents about **9.2% of the global population*, highlighting the scale of extreme poverty and the challenges faced in eradicating it.</p>
+        </div>
+
+        <h2>Effects of Global-Poverty</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Here are some visible effects of global poverty:</p>
+                <ul>
+                    <li>Increased Child Malnutrition: Poverty significantly contributes to food insecurity, leading to higher rates of malnutrition among children, which affects their growth and development</li>
+                    <li>Limited Access to Education: Families in poverty often cannot afford school fees or necessary supplies, resulting in lower school enrollment rates and reduced educational opportunities for children.</li>
+                    <li>Economic Instability: Widespread poverty can destabilize economies, leading to lower productivity, increased unemployment, and reduced economic growth.</li>
+                    <li>Social Inequality: Poverty often exacerbates existing inequalities, leading to social tensions, increased crime rates, and instability in communities.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/452713605/photo/educate.jpg?s=612x612&w=0&k=20&c=_QQSdG-LoFwaErAuvQ_qshueP-muX3kQTrWjEPICoGs=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1252389198/photo/coronavirus-and-economy-news-headlines.jpg?s=612x612&w=0&k=20&c=txbws8IKyznbwfFsJO7Wo-s9hnpbGUev4tfYqawoAs0=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 1. Economic Instability</h1>
+                <ul>
+                    <li><b>Stunted Economic Growth:</b>  Poverty-stricken regions experience slow or stagnant economic growth, limiting global economic development.</li>
+                    <li> <b>Unemployment: </b>High poverty rates contribute to widespread unemployment, reducing overall productivity and increasing dependency on aid.</li>
+                    <li><b>Wealth Inequality: </b>The widening gap between the wealthy and the poor undermines social cohesion and leads to economic disparity on a global scale.</li>
+                    <li><b>Market Instability: </b>Poor populations have limited purchasing power, affecting global markets and demand for goods and services.</li>
+                    <li><b>Debt Traps:</b>Countries with high poverty levels often accumulate unsustainable levels of debt, further weakening their economies.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Humanitarian Crisis</h1>
+                <ul>
+                    <li><b>  Hunger and Malnutrition:  </b> Millions of people, particularly in developing regions, face chronic hunger and malnutrition, leading to widespread health crises.</li>
+                    <li><b>Child Mortality: </b>Lack of access to healthcare and proper nutrition leads to high rates of infant and child mortality in impoverished areas.</li>
+                    <li><b>   Displacement: </b> Poverty forces millions of people to flee their homes in search of better living conditions, creating refugee crises and straining resources in host nations.</li>
+                    <li><b>Health Epidemics: </b>Poor populations are more susceptible to health epidemics such as cholera, tuberculosis, and other preventable diseases due to lack of access to medical care.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1166345507/photo/giving-a-hand.jpg?s=612x612&w=0&k=20&c=99jHz_siIqzbI_HIsl6ofOw06Ex2IKT4xBQPtROMGFE=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1292719561/photo/a-beautiful-young-woman-is-watering-flowers-with-a-glass-of-water-in-her-hands-at-her-kitchen.jpg?s=612x612&w=0&k=20&c=fd4tbySEdy-TVFnf0uMVo8LX5uPaY-ydMcueehmco80=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3. Food and Water Insecurity</h1>
+                <ul>
+                    <li><b>Hunger and Starvation:</b> Poverty-stricken communities face limited access to sufficient food, leading to widespread hunger and even famine in extreme cases.</li>
+                    <li> <b>Water Scarcity:  </b>Lack of access to clean water is a persistent issue in impoverished regions, contributing to disease outbreaks and limiting agricultural productivity.</li>
+                    <li><b>Agricultural Collapse:  </b> Poverty limits farmers' ability to invest in improved farming techniques, leading to lower yields and threatening food security.</li>
+                    <li><b>Price Volatility: </b> Global food prices are often unstable, disproportionately affecting poor populations who are already struggling to afford basic necessities.</li>
+                    <li><b>Water-Borne Diseases: </b>Lack of clean water and sanitation contributes to the spread of water-borne diseases, affecting the health and livelihoods of poor communities.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 4. Educational Barriers</h1>
+                <ul>
+                    <li><b> Lack of Access to Education:  </b> Poverty limits access to education, particularly in rural and marginalized communities, leading to low literacy rates and limited job opportunities.</li>
+                    <li><b>Gender Inequality: </b>Girls in impoverished regions are more likely to be denied education, exacerbating gender disparities and limiting their economic and social potential.</li>
+                    <li><b> Child Labor: </b>Many children in poor communities are forced into labor, depriving them of education and perpetuating the cycle of poverty.</li>
+                    <li><b> Technology Divide:</b>Impoverished areas lack access to modern technology, limiting their educational resources and potential for innovation.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1555679895/photo/young-student-behind-a-large-pile-of-test-books.jpg?s=612x612&w=0&k=20&c=e20g-lzTOCS4wsOp4_4aBEt5v7vKjxn6lTqVL9JdQLo=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1211656094/photo/the-young-woman-with-medical-mask-on-her-face-stands-on-the-crowded-street.jpg?s=612x612&w=0&k=20&c=0wSp6f9_gFFukWWqcD45pTYKyLkGaUbefpaU7QH9gOw=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 5. Health Threats</h1>
+                <ul>
+                    <li><b>Disease and Mortality:  </b> Impoverished communities face high levels of disease, including preventable conditions such as malaria, diarrhea, and respiratory infections.</li>
+                    <li> <b>Malnutrition: </b>Poor nutrition leads to stunted growth and developmental issues in children, creating long-term health challenges.</li>
+                    <li><b>Lack of Healthcare Access: </b>Many poor people lack access to basic healthcare services, leading to untreated illnesses and preventable deaths.</li>
+                    <li><b>Mental Health Issues:  </b>The stress and trauma of living in poverty contribute to a range of mental health issues, including depression and anxiety.</li>
+                    <li><b>Maternal and Child Health:  </b> Pregnant women and children in poverty are especially vulnerable to health complications due to inadequate healthcare and nutrition.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

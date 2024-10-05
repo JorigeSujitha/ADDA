@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Climate Change: A Global Emergency
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Climate Change</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1147070895/photo/group-of-demonstrators-on-road-young-people-from-different-culture-and-race-fight-for-climate.jpg?s=612x612&w=0&k=20&c=dvTz2ptifqbwZs8t5cm52QRPDQ6Oa5M1zS4UuTCPJHY=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Climate change refers to significant changes in global temperatures and weather patterns over time. While
+                    climate change is a natural phenomenon, scientific evidence shows that human activities, such as burning
+                    fossil fuels, deforestation, and industrial emissions, have accelerated these changes, causing severe
+                    environmental and societal impacts.</p>
+
+                <p>Rising temperatures, melting ice caps, rising sea levels, and increasing frequency of extreme weather
+                    events such as hurricanes, floods, and droughts, all point to a planet under immense stress. The future
+                    of the Earth’s ecosystems and the well-being of its inhabitants depend on global efforts to mitigate
+                    these effects.</p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>The Arctic is warming twice as fast as the global average. If global temperatures continue to rise, polar
+                ice sheets will melt at an alarming rate, resulting in global sea levels rising by 1-3 feet by 2100.</p>
+        </div>
+
+        <h2>Effects of Climate Change</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Climate change is already having visible effects on the world. Some of these impacts include:</p>
+                <ul>
+                    <li>Rising sea levels leading to coastal flooding</li>
+                    <li>Increased frequency and severity of wildfires</li>
+                    <li>More frequent heatwaves and changing weather patterns</li>
+                    <li>Loss of biodiversity as species struggle to adapt to new climates</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/649087808/photo/landscape-of-meadow-field-with-the-changing-environment.jpg?s=612x612&w=0&k=20&c=E9kwHKRptQttL_t-QvNP8tHR_sBWr8uH3halLDxDGto=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/2165295649/photo/ideas-for-reducing-carbon-emissions-that-cause-global-climate-change-businessman-shows-rising.jpg?s=612x612&w=0&k=20&c=bLl2gREEBrRvZTHAqptoTIBkGqn3ghyhNHQ1mCyqwbg=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  1. Rising Global Temperatures</h1>
+                <ul>
+                    <li><b>Health Risks :</b> Increased incidence of heat related illnesses and mortality.</li>
+                    <li> <b>Economic Impact : </b>Reduced agricultural yields and outdoor labor productivity.</li>
+                    <li><b>Economic Impact : </b>Reduced agricultural yields and outdoor labor productivity.</li>
+                    <li><b>Feedback Mechanisms : </b>Thawing permafrost releasing more greenhouse gases.</li>
+                    <li><b>Wildfires : </b>Greater risk and intensity of wildfires due to higher temperatures.</li>
+                    <li><b>Increased Energy Demand : </b>Higher cooling requirements leading to energy shortages</li>
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Melting Ice Caps and Sea Level Rise</h1>
+                <ul>
+                    <li><b>   Coastal Flooding : </b> Increased risk of flooding in coastal cities and communities.</li>
+                    <li><b>Ecosystem Loss : </b>Threat to polar habitats and marine life due to changing conditions.</li>
+                    <li><b>   Displacement : </b>Potential displacement of millions due to rising sea levels.</li>
+                    <li><b>Saltwater Intrusion : </b>Contamination of freshwater supplies in coastal regions.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/499379723/photo/icebergs-floating-in-the-ocean.jpg?s=612x612&w=0&k=20&c=RO9bSZOnqHfZyTcMM01wknpeoWNJyG_WnJxvI_gALlw=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1317713882/photo/eco-energy-concept.jpg?s=612x612&w=0&k=20&c=MHOg3DrinUpLPnY4mKSz8uivn4nosc_9WAUhyLAHbUM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3. Ecosystem Disruption</h1>
+                <ul>
+                    <li><b>Biodiversity Loss : </b> Increased extinction rates and loss of species.</li>
+                    <li> <b>Habitat Alteration :  </b>Changing habitats affecting wildlife migration patterns.</li>
+                    <li><b>Food Web Changes : </b>Disruption of local and global food chains.</li>
+                    <li><b>Ecosystem Services :  </b>Degradation of essential services such as pollination and water purification.</li>
+                    <li><b>Wildfires : </b>Greater risk and intensity of wildfires due to higher temperatures.</li>
+                    <li><b>   Invasive Species :  </b>Increased spread of invasive species disrupting local ecosystems.</li>
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>  4. Food and Water Scarcity</h1>
+                <ul>
+                    <li><b>    Crop Yields Decline :  </b>  Reduced yields for staple crops like wheat and rice.</li>
+                    <li><b>Water Scarcity : </b>Decreased freshwater availability due to droughts.</li>
+                    <li><b>   Increased Prices :  </b>Rising food prices leading to hunger and malnutrition.</li>
+                    <li><b>   Farming Viability :  </b>Increased difficulty for farmers to maintain viable operations.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/2174148148/photo/world-hunger-awareness-with-globe-and-wooden-blocks-representing-urgent-global-issue.jpg?s=612x612&w=0&k=20&c=DeqLOD9lefWCze7hpp3iMxc7msz3FkrBVzOnsgLjdYE=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/484894842/photo/young-nerd-boy-hates-eating-broccoli.jpg?s=612x612&w=0&k=20&c=pjEm3XIRCHNigxwwHi7D8Tmod0BADsbu9U58YOiQPCc=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  5. Health Impacts</h1>
+                <ul>
+                    <li><b>Respiratory Diseases :  </b> Increased prevalence of asthma and other respiratory issues.</li>
+                    <li> <b>Vector Borne Diseases :  </b>Expansion of diseases like malaria and dengue.</li>
+                    <li><b>Heat Related Illnesses :  </b>Increased incidence of heat exhaustion and heat stroke.</li>
+                    <li><b>Mental Health Issues :   </b>Trauma and anxiety stemming from climate disasters.</li>
+                    <li><b>Healthcare Strain :  </b>Increased burden on healthcare systems due to climate related health issues.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

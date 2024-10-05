@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Food Security
+    </header>
+
+    <div class="container">
+        <h2>The Threat of   Food Security</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://agrigateglobal.com/wp-content/uploads/2021/07/images-2021-07-13T120809.712_copy_1200x676-1024x577.jpeg">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>The threat to food security is increasingly urgent due to climate change, population growth, and geopolitical conflicts. Unpredictable weather patterns and extreme events can devastate agricultural production, leading to decreased food availability. Additionally, supply chain disruptions further hinder access to food, particularly in vulnerable regions.</p>
+
+                <p>As food insecurity rises, it results in malnutrition and increased health problems among affected populations. The economic impact can lead to rising food prices and greater inequality, disproportionately affecting low-income families. Urgent action is needed to promote sustainable agricultural practices and improve food distribution systems.
+
+
+                </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One significant fact about food security is that, according to the United Nations, approximately 811 million people worldwide were undernourished in 2020. This statistic highlights the scale of the food insecurity crisis and underscores the urgent need for comprehensive solutions to ensure that all individuals have access to sufficient and nutritious food.</p>
+        </div>
+
+        <h2>Effects of  Food Security</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Food security is increasingly threatened by various factors. Some of these effects include:</p>
+                <ul>
+                    <li>Rising food prices due to supply chain disruptions and climate impacts</li>
+                    <li>Increased rates of malnutrition as access to nutritious food becomes limited</li>
+                    <li>Greater vulnerability of agricultural systems to pests and diseases</li>
+                    <li> Social unrest and conflict arising from competition over scarce resources</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://th.bing.com/th/id/OIP.TNcOf8eGkqb8TNsnlrXsaQHaE8?rs=1&pid=ImgDetMain">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://cdn.cnn.com/cnnnext/dam/assets/190215162253-climate-change-explainer-super-tease.jpg" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  1.  Climate Change </h1>
+                <ul>
+                    <li><b>Impact on Crop Yields :  </b> Increasing temperatures, changing precipitation patterns, and extreme weather events can negatively affect agricultural productivity.</li>
+                    <li> <b>Soil Degradation :  </b>Climate change can exacerbate soil erosion and degradation, reducing arable land and agricultural output.</li>
+                    
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2.  Population Growth </h1>
+                <ul>
+                    <li><b> Increased Demand for Food :   </b>The global population is projected to reach approximately 8.5 billion by 2030, resulting in higher food demand and pressure on food systems.</li>
+                    <li><b> Urbanization : </b>Rapid urban growth can lead to challenges in food distribution and access, particularly in densely populated areas.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://2.bp.blogspot.com/-CKyJPndMtDw/WltUY6qpPXI/AAAAAAAAASY/InqscVZafx83QzGSY_WML4u0UpcWrpN7wCLcBGAs/s1600/population-growth-graph-white-background-31765396.jpg">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://thumbs.dreamstime.com/z/economic-problems-flat-set-concepts-style-unemployment-dismissal-credits-crisis-overcrowding-bad-ecology-hunger-population-76582038.jpg" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>     3.  Economic Concerns  </h1>
+                <ul>
+                    <li><b>Rising Food Prices :  </b> Economic instability, climate change, and supply chain disruptions can lead to increased food prices, making it harder for vulnerable populations to access nutritious food.</li>
+                    <li> <b>Market Volatility :   </b>Fluctuations in food prices due to trade policies, global demand, and supply chain disruptions can affect food security.
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 4.  Resource Scarcity </h1>
+                <ul>
+                    <li><b>    Water Scarcity :  </b>  Limited water resources for irrigation can hinder agricultural productivity and food production, particularly in arid and semi-arid regions.</li>
+                    <li><b>Land Competition :   </b>Competing demands for land use (e.g., agriculture, urban development, and conservation) may limit available arable land for food production.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://th.bing.com/th/id/R.566858278789c788cc878ba997a9413a?rik=Jt60SFCwpnqVLQ&riu=http%3a%2f%2fd3i3l3kraiqpym.cloudfront.net%2fwp-content%2fuploads%2f2016%2f02%2f13105152%2fwater-scarcity.jpg&ehk=RFp94Z66iSVW99buYr2aj%2fkGFrkXTqrX%2bdWPp3DFs0U%3d&risl=&pid=ImgRaw&r=0">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://uploads-ssl.webflow.com/63a40b5d0bd7064cf2860235/641318f7358366099566d4ed_Trends%20in%20supply%20chain%20and%20market%20disruptions%20compress.jpg" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>    5.  Supply Chain Disruptions </h1>
+                <ul>
+                    <li><b>Pandemic Effects :  </b> The COVID-19 pandemic highlighted vulnerabilities in food supply chains, affecting distribution and access to food.</li>
+                    <li> <b>Geopolitical Tensions :  </b>Conflicts and trade disputes can disrupt food supplies, impacting global food security.
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

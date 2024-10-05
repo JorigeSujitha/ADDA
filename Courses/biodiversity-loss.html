@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Diversity Loss</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Bio-Diversity Loss
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Bio-Diversity Loss</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1300720296/photo/pine-branches-on-fire-and-smoke.jpg?s=612x612&w=0&k=20&c=yyakcnrnKWY6Pzfh_FoVFp89U9iJ1Sn5AWtJmGKRQXQ=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Biodiversity loss poses a significant threat to the stability and resilience of ecosystems worldwide. As species become extinct, the intricate web of life that sustains our planet weakens, leading to the disruption of essential ecosystem services such as pollination, water purification, and nutrient cycling. These services are crucial for human survival and well-being.</p>
+
+                <p>Moreover, biodiversity loss is often driven by human activities such as deforestation, urbanization, overfishing, and pollution. These actions lead to habitat destruction, fragmentation, and degradation, further threatening the survival of numerous species. The extinction of keystone species, which play a critical role in maintaining the structure of an ecosystem, can have cascading effects on other organisms and disrupt food chains. </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>Currently, it is estimated that around 1 million species of plants and animals are at risk of extinction within the next few decades, primarily due to human activities such as habitat destruction, pollution, overexploitation, and climate change. This rapid decline in biodiversity poses a significant threat to ecosystems and the services they provide, which are crucial for human survival and well-being.</p>
+        </div>
+
+        <h2>Effects of Bio-Diversity Loss</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Biodiversity loss is increasingly impacting ecosystems and human societies. Some of these effects include:</p>
+                <ul>
+                    <li>Declining Ecosystem Resilience: Reduced biodiversity weakens the ability of ecosystems to recover from disturbances, making them more vulnerable to collapse.</li>
+                    <li>Threats to Food Security: The loss of plant and animal species diminishes agricultural diversity, threatening crop yields and food systems.</li>
+                    <li>Disruption of Ecosystem Services: Biodiversity loss leads to a decline in essential services like pollination, water purification, and climate regulation, which are vital for human survival.</li>
+                    <li>Increased Vulnerability to Diseases: Lower biodiversity can result in increased outbreaks of diseases, as fewer species mean less natural resistance to pathogens.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1360571270/photo/co2-net-zero-emission-carbon-neutrality-concept-against-a-forest-with-keywords.jpg?s=612x612&w=0&k=20&c=JZN5sv_F1fHJYyGS-NBDE3i_GfuFlVoXNk9qcqG9Ekg=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/804500172/photo/squeeze-water.jpg?s=612x612&w=0&k=20&c=fJTqWSO-LS7ccF_EfwoR1QRK8b2gjzRvHEwYxmgq2cs=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   1. Water Scarcity</h1>
+                <ul>
+                    <li><b>   Declining Freshwater Supplies : </b>Reduced biodiversity weakens the ability of ecosystems to recover from disturbances, making them more vulnerable to collapse.</li>
+                    <li> <b>Drought Frequency :  </b>More frequent and severe droughts due to climate change will exacerbate water scarcity.</li>
+                    <li><b>   Groundwater Depletion :  </b>Over extraction of groundwater for agriculture and drinking will lead to depletion of aquifers.</li>
+                    <li><b>Access Inequality :  </b>Disparities in access to clean and safe drinking water may intensify social tensions.</li>
+                    <li><b>   Water Conflicts : </b>Increased competition for water resources may lead to conflicts between communities and nations.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>   2. Food Scarcity</h1>
+                <ul>
+                    <li><b>    Declining Agricultural Yields : </b> Climate change and soil degradation will negatively impact crop production, particularly in vulnerable regions.</li>
+                    <li><b>Rising Food Prices : </b>Scarcity of resources like water and arable land may lead to higher food prices, affecting global food security.</li>
+                    <li><b>     Malnutrition </b>Food shortages could exacerbate malnutrition, particularly in developing countries where access to diverse diets is limited.</li>
+                    <li><b>   Supply Chain Vulnerabilities :  </b>Disruptions in supply chains due to climate events or geopolitical tensions can lead to food scarcity.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/503417374/photo/volunteer-caucasian-woman-giving-grain-to-starving-children.jpg?s=612x612&w=0&k=20&c=VqSaiVfAza4v-D-Km-wFnbIpSVX71AyadeNv4z4miVk=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/2153602379/photo/concept-of-scarcity-energy-crisis-and-dependence-on-fossil-fuels-1.jpg?s=612x612&w=0&k=20&c=NTZebmEn5HqvN5ONq6PSNCoICf6OUhOTUdtSgEHav70=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   3. Energy Scarcity</h1>
+                <ul>
+                    <li><b>Fossil Fuel Depletion :  </b> As fossil fuel reserves diminish, energy prices may rise and access to affordable energy becomes limited.</li>
+                    <li> <b>Transition Challenges :   </b>Difficulty in transitioning to renewable energy sources may lead to energy shortages in the interim.</li>
+                    <li><b>   Increased Demand :  </b>Rapid urbanization and population growth will heighten energy demand, straining existing energy infrastructure.</li>
+                    <li><b>Energy Equity :   </b>Disparities in access to energy can lead to increased inequality, particularly affecting low income communities.</li>
+                    <li><b>Geopolitical Tensions : </b>Competition for remaining fossil fuel resources may lead to geopolitical conflicts and instability</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>   4. Raw Material Scarcity</h1>
+                <ul>
+                    <li><b> Mineral and Metal Shortages :  </b> Increasing demand for raw materials, such as lithium for batteries and rare earth elements, may lead to shortages.</li>
+                    <li><b>   Resource Extraction Impact : </b>Over extraction of materials can lead to environmental degradation and loss of biodiversity.</li>
+                    <li><b>  Supply Chain Disruptions :   </b>Geopolitical tensions and trade restrictions may disrupt the supply chains for critical materials.</li>
+                    <li><b>     Recycling Challenges :   </b>Inefficient recycling processes may hinder recovery of valuable materials from waste.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/172382409/photo/basil-vegetables-spaghetti-pasta-dinner-cooking-preparation-on-cutting-board.jpg?s=612x612&w=0&k=20&c=evLz_E0xXf93dUas156MdpqNcNw7Q0506i9LAR6_oho=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1201756108/photo/dramatic-sunset-on-the-sky-and-coal-power-plant-factory.jpg?s=612x612&w=0&k=20&c=1WhJrsf5G4dEuTzrTMfc7BJ-bl9qRa6CcXhCahEQmDw=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  5. Ecosystem Resource Depletion</h1>
+                <ul>
+                    <li><b>Overfishing : </b> Unsustainable fishing practices may lead to the depletion of fish stocks, threatening marine biodiversity and food security.</li>
+                    <li> <b>Deforestation :   </b>Continued deforestation for agriculture and development reduces biodiversity and disrupts ecosystems.</li>
+                    <li><b>   Soil Degradation : </b>Intensive farming practices deplete soil nutrients, reducing agricultural productivity and increasing food scarcity.</li>
+                    <li><b>Biodiversity Loss :   </b>The loss of biodiversity impacts ecosystem services, such as pollination and natural pest control, which are vital for food production.</li>
+                    <li><b>Climate Resilience :  </b>Depletion of natural resources can hinder the ability of ecosystems to adapt to changing climate conditions.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Mental Health Crisis
+    </header>
+
+    <div class="container">
+        <h2>The Threat of  Mental Health Crisis</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://getmegiddy.com/sites/default/files/2022-10/are-we-in-mental-health-crisis-P-Social.jpg">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>The threat of a mental health crisis is escalating globally, fueled by social isolation, economic uncertainty, and the impacts of the COVID-19 pandemic. Many individuals are experiencing increased anxiety and depression, leading to a significant rise in mental health disorders. Stigma often prevents people from seeking help, further worsening their conditions.</p>
+
+                <p>As mental health issues become more prevalent, they strain healthcare systems and impact workforce productivity. The economic costs of untreated mental health conditions, including lost productivity and increased healthcare expenses, can be substantial. Urgent action is needed to improve access to care and raise public awareness about mental health challenges.
+
+
+
+
+                </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One significant fact about the mental health crisis is that, according to the World Health Organization (WHO), depression is expected to be the leading cause of disability worldwide by 2030. This underscores the growing prevalence of mental health issues and the urgent need for effective treatment and support systems.</p>
+        </div>
+
+        <h2>Effects of  Mental Health Crisis</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>The mental health crisis is having significant impacts on individuals and communities. Some of these effects include:</p>
+                <ul>
+                    <li>Increased rates of anxiety and depression among various age groups</li>
+                    <li>Higher instances of substance abuse as individuals seek coping mechanisms</li>
+                    <li>Strain on healthcare systems due to the rising demand for mental health services</li>
+                    <li> Long-term consequences on productivity and economic stability as untreated issues persist</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://www.zvhc.org/wp-content/uploads/2022/03/ZVHC.SMgraphics.crisis-scaled.jpg">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://miro.medium.com/max/2398/1*9SGQOjWPvaavHLRyLp_PCw.jpeg">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>1.  Prevalence and Accessibility  </h1>
+                <ul>
+                    <li><b>Rising Rates of Mental Health Disorders : </b>Increased incidence of conditions such as anxiety, depression, PTSD, and other mental health disorders due to various societal pressures.</li>
+                    <li> <b>Access to Mental Health Services : </b>Many individuals may struggle to access adequate mental health care due to stigma, lack of resources, or insufficient healthcare infrastructure.
+
+                    </li>
+                    
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2.  Economic Impact  </h1>
+                <ul>
+                    <li><b> Workforce Productivity : </b>The mental health crisis may lead to decreased productivity and increased absenteeism in the workplace, affecting overall economic performance.</li>
+                    <li><b>Healthcare Costs : </b>Rising mental health issues will strain healthcare systems and resources, leading to increased costs for treatment and support services.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://www.pymnts.com/wp-content/uploads/2019/09/internet-sector-economic-impact.jpg">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://knowledge.wharton.upenn.edu/wp-content/uploads/2022/05/Social-issues.jpg" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   3.  Social Concerns  </h1>
+                <ul>
+                    <li><b> Stigmatization :  </b> Persistent stigma surrounding mental health may hinder individuals from seeking help, leading to worsening conditions and societal division.</li>
+                    <li> <b>Impact on Relationships :  </b>Mental health issues can strain family, social, and community relationships, leading to increased social isolation and conflict.
+
+
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 4.  Youth and Vulnerable Populations  </h1>
+                <ul>
+                    <li><b>   Impact on Children and Adolescents :  </b> Increased mental health challenges among youth, driven by social media, academic pressures, and family dynamics, can have long-term consequences.</li>
+                    <li><b> Vulnerability of Marginalized Groups :  </b>Certain populations, such as refugees, the homeless, and those experiencing poverty, may face heightened risks and fewer resources for mental health support.
+
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://th.bing.com/th/id/OIP.fFnHaMp6_qbVvWlGP5wAHwHaFX?rs=1&pid=ImgDetMain">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://cubittech.com/wp-content/uploads/2020/12/tech-problems-1110x550.png">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 5.  Technological Concerns  </h1>
+                <ul>
+                    <li><b>Role of Social Media :  </b> The influence of social media on mental health, including cyberbullying and unrealistic comparisons, may exacerbate mental health issues, especially among young people.</li>
+                    <li> <b>  Digital Mental Health Solutions :  </b>While technology offers new avenues for support (e.g., teletherapy), there may be concerns about the effectiveness, privacy, and accessibility of these solutions.
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

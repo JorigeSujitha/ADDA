@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global-Health-Pandemics</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Global-Health-Pandemics
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Global-Health-Pandemics</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1652368870/vector/global-healthcare-illustration.jpg?s=612x612&w=0&k=20&c=UPuHb9YqsxBI1HdrlEW9kHmHmPFndqQYgE9JZuss5ys=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                
+                <p><b>Strain on Healthcare Systems: </b>Pandemics overwhelm healthcare infrastructure, leading to shortages in medical supplies, hospital beds, and healthcare personnel, especially in under-resourced regions. This strain reduces the system's ability to provide regular medical care, worsening overall health outcomes.</p>
+                <p><b>Economic and Social Disruption:</b> Global pandemics cause widespread economic disruptions, from job losses and business closures to global supply chain breakdowns. Social isolation, mental health crises, and increased poverty levels further exacerbate the societal toll during health pandemics.</p>
+                
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One fact about global health pandemics is that **pandemics can cause significant economic losses, with estimates suggesting that the global economy could lose up to $570 billion annually, or 0.7% of global GDP, due to the impacts of future pandemics.</p>
+        </div>
+
+        <h2>Effects of Global-Health-Pandemics</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Global health pandemics pose serious threats to societies worldwide. Some of these impacts include:</p>
+                <ul>
+                    <li>Widespread illness leading to overwhelmed healthcare systems</li>
+                    <li>Economic disruptions from lockdowns and restricted activities</li>
+                    <li>Increased mortality rates, particularly in vulnerable populations</li>
+                    <li>Global supply chain interruptions affecting access to essential goods</li>
+                    <li>Social and mental health challenges due to isolation and stress during pandemics</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1222745573/photo/earth-in-mask-coronavirus-pandemic-concept.jpg?s=612x612&w=0&k=20&c=hoUFapGrgV8umhHT7GluVCHp41euq581XViDkcBSMmA=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1187665684/photo/displeased-woman-with-unhealthy-and-healthy-food-on-table.jpg?s=612x612&w=0&k=20&c=2NkPHEejgv8wgMa80W6UaSqoqivV-geLVEhH01l_8R4=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   1. Health Risks </h1>
+                <ul>
+                    
+                    <li><b>Widespread Illness:</b>Pandemics lead to rapid transmission of infectious diseases, affecting large populations globally.</li>
+                    <li><b>Increased Mortality:  </b>Vulnerable groups such as the elderly, immunocompromised individuals, and those with pre-existing health conditions face higher risks of death.</li>
+                    <li><b>New Variants: </b>Mutations of viruses can result in more infectious or deadly variants, complicating prevention and treatment.</li>
+                    <li><b>Public Health Crisis:  </b>Global health systems struggle to manage high infection rates, leading to crises in public health infrastructure.</li>
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Healthcare Strain</h1>
+                <ul>
+                    <li><b>  Hospital Overload: </b>  Hospitals and clinics become overwhelmed with patients, leading to shortages of medical supplies, equipment, and staff.</li>
+                    <li><b>Delayed Treatment: </b>Non-pandemic-related medical treatments and surgeries are often delayed or cancelled, worsening other health conditions.</li>
+                    <li><b> Burnout:  </b>Healthcare workers experience high levels of stress and burnout due to increased workloads and emotional toll.</li>
+                    <li><b>Resource Allocation: </b>Limited healthcare resources force difficult decisions about which patients receive care.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1202320190/photo/emotional-portrait-of-woman-suffering-from-mental-disorder.jpg?s=612x612&w=0&k=20&c=Ilc4QJT6T0AZOMlEko_poWIADqWxlxwU_WKyYJjd_Gc=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1406901519/photo/financial-crisis-business-market-graph-on-economic-background-with-growth-money-price-arrow.jpg?s=612x612&w=0&k=20&c=Plc6ZhWsGbWAtz0x4rOCx9yzf8qr9eiVHayBe0eV0WY=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3. Economic Impact</h1>
+                <ul>
+                    <li><b>Business Closures:  </b> Many businesses, especially small enterprises, shut down during pandemics due to loss of revenue</li>
+                    <li> <b>Unemployment Surge:   </b>Massive job losses occur as industries such as tourism, hospitality, and retail are hit hardest.</li>
+                    <li><b>Global Recession:</b> Extended pandemics can lead to global economic recessions, lowering growth and increasing debt</li>
+                    <li><b>Government Expenditure: </b>Increased spending on public health and social welfare programs, often leading to budget deficits.</li>
+                   
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>  4. Workforce Disruption</h1>
+                <ul>
+                    <li><b>Remote Work Challenges:</b>Companies face challenges in transitioning to remote work, especially in industries requiring physical presence.
+                    </li>
+                    <li><b>Loss of Skilled Workers: </b>Pandemics can disproportionately affect skilled workers, causing long-term disruptions in certain industries.</li>
+                    <li><b>Labor Market Shifts: </b>Some sectors, such as healthcare and technology, see a surge in demand, while others face severe downturns.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1497302635/photo/the-forklift-is-interrupting-the-movement-of-traffic-by-removing-one-of-its-links.jpg?s=612x612&w=0&k=20&c=Tp0-R0PG7ClYQamo9BdsS6AfG2fuSg0PsFkBy_bBVWA=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1081869356/photo/taking-on-the-late-shift-with-true-dedication.jpg?s=612x612&w=0&k=20&c=6cd0XCc7SXbwh3gDTDgg7yjljBPbW8gAmUUmDCQqs9E=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 5. Supply Chain Interruptions</h1>
+                <ul>
+                    <li><b>Production Delays:</b>  Manufacturing slowdowns occur due to disruptions in raw material supply and factory closures.</li>
+                    <li> <b>Logistics Disruptions:</b>Restrictions on transport and travel delay the movement of goods, increasing costs and scarcity.</li>
+                    <li><b>Essential Goods Shortages:  </b>Pandemics often cause shortages in essential products like medicines, food, and hygiene supplies.</li>
+                    <li><b>Price Volatility: </b>Supply chain disruptions lead to price hikes for many goods, exacerbating inflation and cost of living.</li>
+                   
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

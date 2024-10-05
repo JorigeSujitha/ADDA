@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Global Energy Transition 
+    </header>
+
+    <div class="container">
+        <h2>The Threat of  Global Energy Transition </h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1401993112/photo/two-engineer-design-professionals-discussion-about-calculate-to-use-pure-energy-nature-and.jpg?s=612x612&w=0&k=20&c=w2op72AS5AUwVgwh6rJU4t5ejOTu33l9Bu2gQxTSQbg=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>The threat of a global energy transition includes challenges in moving from fossil fuels to renewable energy sources. Political and economic interests in fossil fuel industries may create resistance to necessary changes. Without coordinated efforts, these obstacles could hinder effective action against climate change.
+
+                </p>
+
+                <p>Energy inequality poses a significant risk as countries implement renewable solutions. Regions lacking resources for the transition may be left behind, exacerbating existing disparities. Equitable policies and support are essential to ensure a successful transition for all nations, especially in developing areas.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One significant fact about the global energy transition is that, according to the International Renewable Energy Agency (IRENA), renewable energy sources accounted for nearly 82% of new power capacity added globally in 2020. This shift underscores the growing commitment to sustainable energy and the potential for a cleaner energy future.</p>
+        </div>
+
+        <h2>Effects of  GeoPolitical Tensions</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>The global energy transition is having significant impacts on economies and societies. Some of these effects include:
+
+                </p>
+                <ul>
+                    <li>Increased investment in renewable energy technologies, driving job creation in green sectors</li>
+                    <li>Greater energy independence as countries reduce reliance on fossil fuel imports</li>
+                    <li>Economic challenges for regions dependent on fossil fuels, leading to job losses and social disruption</li>
+                    <li> Enhanced resilience to energy price fluctuations and environmental crises through diversified energy sources
+
+                    </li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/2159020030/photo/energy-saving-home-ideas-concept.jpg?s=612x612&w=0&k=20&c=UWP1UEsVQkCsGoTIrneg6VcP2WrS0gwq_5IXewi-Gl4=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1410602819/photo/3d-rendering-concept-economy-crisis.jpg?s=612x612&w=0&k=20&c=66IQt8dfqUWapltbFA8y0-4LTENxW6KLXIPWiB1h7-U=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  1.  Environmental Concerns  </h1>
+                <ul>
+                    <li><b>Climate Change Mitigation :  </b>The urgency to reduce greenhouse gas emissions to combat climate change will drive the transition, with potential challenges in meeting international agreements.</li>
+                    <li> <b> Resource Depletion :  </b>: Increased demand for renewable energy technologies may strain resources like rare earth metals, leading to environmental degradation from mining and extraction.</li>
+                    
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>  2.  Economic Concerns </h1>
+                <ul>
+                    <li><b> Energy Security :  </b>The shift from fossil fuels to renewable sources may create vulnerabilities in energy supply chains, particularly in regions reliant on traditional energy sources.</li>
+                    <li><b> Investment and Financing :  </b>The need for substantial investments in renewable infrastructure and technologies could strain public and private funding sources, affecting economic growth.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1435661969/photo/close-up-of-children-holding-a-planet-at-the-beach.jpg?s=612x612&w=0&k=20&c=TuZTL8KEdqNQxS5nlsH5i1tTOKNWopj2dHWkm9yk2uo=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1070519266/vector/discussion-and-communication-in-the-office.jpg?s=612x612&w=0&k=20&c=IkTrf2AMUQhV6BctkCyHqjymmS8LSwI6tAcb94xEdNI=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3.  Technological Concerns  </h1>
+                <ul>
+                    <li><b>Infrastructure Adaptation : </b> Existing energy infrastructure may require significant upgrades to accommodate renewable energy sources and storage solutions. </li>
+                    <li> <b> Intermittency of Renewables :  </b>The variable nature of renewable energy sources like solar and wind presents challenges for grid stability and reliability.
+
+                    </li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>  4.  Social Concerns  </h1>
+                <ul>
+                    <li><b>  Job Displacement : </b> Transitioning away from fossil fuels may lead to job losses in traditional energy sectors, necessitating reskilling and workforce transition strategies.</li>
+                    <li><b>  Energy Access and Equity :  </b>Ensuring that marginalized and low-income communities have access to affordable renewable energy sources will be crucial to prevent energy inequities.
+
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1413735503/photo/social-media-social-media-marketing-thailand-social-media-engagement-post-structure.jpg?s=612x612&w=0&k=20&c=7Y4Bdom9c7paYa67nSCvwSuFoppYxJIh-CTYqe6J4Js=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1600109755/vector/people-holding-signs-banners-and-placards-on-a-protest-demonstration-people-against-violence.jpg?s=612x612&w=0&k=20&c=wqIGDyrlON9It1zFuzdQffM26ZHmxNAJ4NRcMZT6lUQ=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   5.  Political Concerns  </h1>
+                <ul>
+                    <li><b>Policy and Regulation :  </b> The need for supportive policies and regulations to incentivize renewable energy adoption and manage the phase-out of fossil fuels will be critical.</li>
+                    <li> <b>  Geopolitical Tensions : </b>The transition may alter global energy dynamics, potentially leading to conflicts over resources and influence in new energy markets.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

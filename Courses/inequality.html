@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Inequality</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Social Inequality
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Social Inequality</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1465588301/vector/life-is-not-fair.jpg?s=612x612&w=0&k=20&c=mzPrlfWe4-h2qyloIFmOHqmvRJ7f5F2eKWuZH5hezi0=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Social inequality poses significant threats to societal cohesion and individual well-being. It is characterized by the uneven distribution of resources, opportunities, and privileges among different social groups, often resulting in disparities in income, education, healthcare access, and political representation. </p>
+
+                <p>The implications of social inequality extend beyond economic metrics, influencing health outcomes and overall quality of life. Individuals in marginalized groups often experience poorer health due to a lack of access to quality healthcare, nutritious food, and safe living conditions. This inequity can perpetuate a cycle of poverty, as those who are disadvantaged are less likely to receive a quality education or job opportunities, further entrenching social divides. </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>As of 2021, the richest 1% of the world's population owned over 44% of the total global wealth, while the bottom 50% held less than 1%, highlighting the stark disparity in wealth distribution and its implications for social inequality.</p>
+        </div>
+
+        <h2>Effects of Social Inequality</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Social inequality is already having visible effects on communities around the world. Some of these impacts include:</p>
+                <ul>
+                    <li>Limited Access to Quality Education: Children from low-income families often attend underfunded schools, resulting in a lack of resources and opportunities for academic success.</li>
+                    <li>Health Disparities: Marginalized communities face higher rates of chronic illnesses and lower life expectancy due to inadequate access to healthcare services and healthy living conditions.</li>
+                    <li>Economic Marginalization: Individuals from disadvantaged backgrounds frequently encounter barriers to employment, leading to higher unemployment rates and reduced economic mobility.</li>
+                    <li>Increased Crime and Violence: Social inequality can contribute to higher crime rates, as economic desperation and lack of opportunities lead individuals to resort to illegal activities for survival.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1514031152/vector/population-transition-to-aging-society-impact-on-economic-structure-from-increasing.jpg?s=612x612&w=0&k=20&c=mirzT_RNIaj0e_0RJ_n0WcWnS0tPqAXogPDoWCGzlRo=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/832141594/photo/medications-in-a-cup-thermometer-and-stethoscope.jpg?s=612x612&w=0&k=20&c=xj7wQvUFA4da6CJoSnzHZG6H-XI2dlMnwxC8qqQf_Hw=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>    1.  Health Inequities </h1>
+                <ul>
+                    <li><b>Disproportionate Impact:  </b> The pandemic disproportionately affected marginalized communities, including low-income families, racial and ethnic minorities, and people with disabilities. Access to healthcare and resources like vaccines and treatment has been unequal, leading to higher infection and mortality rates in these groups.</li>
+                    <li> <b>Mental Health Crisis:   </b>The pandemic has triggered a mental health crisis, particularly in vulnerable populations. Economic insecurity, isolation, and fear have heightened anxiety and depression, which can disproportionately affect those already facing social inequalities.</li>
+                    
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>   2.  Economic Disparities </h1>
+                <ul>
+                    <li><b>Job Losses and Economic Insecurity:</b>  Many low-wage workers in sectors like retail, hospitality, and service industries lost their jobs during lockdowns. The resulting economic instability has widened the wealth gap, with wealthier individuals and businesses recovering faster.</li>
+                    <li><b>Access to Technology and Education: </b> The shift to remote learning exposed significant disparities in access to technology. Students from low-income families often lacked reliable internet and devices, hindering their education and exacerbating the education gap.</li>
+                    
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1576334739/vector/weight-poor-and-rich-vector-concept.jpg?s=612x612&w=0&k=20&c=5B5jKZGxZUGeSinssS1wl7yTGQUHVVGveGu3Mrcg5xc=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1317713882/photo/eco-energy-concept.jpg?s=612x612&w=0&k=20&c=MHOg3DrinUpLPnY4mKSz8uivn4nosc_9WAUhyLAHbUM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>   3.  Gender Inequality </h1>
+                <ul>
+                    <li><b>Increased Care Responsibilities:  </b>Women, particularly those in low-income households, faced increased caregiving responsibilities during the pandemic, affecting their employment opportunities and mental health. This regression in gender equality could have lasting implications on women's participation in the workforce.</li>
+                    <li> <b>Violence Against Women:</b>  The pandemic saw a rise in domestic violence cases as lockdowns confined many women with their abusers. The lack of access to support services during this time has made it harder for victims to seek help.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>   4.  Global Health Systems </h1>
+                <ul>
+                    <li><b>   Vaccine Distribution:  </b> The unequal distribution of COVID-19 vaccines highlighted the global health system's shortcomings. Wealthier nations secured doses early, while lower-income countries struggled to access vaccines, raising concerns about vaccine equity and the need for global health reform.</li>
+                    <li><b>Strengthening Health Systems:  </b>The pandemic underscored the necessity of investing in health systems, especially in underserved areas. Building resilient healthcare infrastructure is vital to address not only pandemic preparedness but also general health disparities.</li>
+                   
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1290688094/photo/can-we-close-the-gap-yes-we-can.jpg?s=612x612&w=0&k=20&c=URcN5GJjZsBs1cmNDQIZFMFRtW3Y43LjKsa9QKAoEGs=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1939932331/photo/composite-collage-against-a-fragment-of-software-code-a-woman%C3%A2s-hand-points-to-the-hand-of.jpg?s=612x612&w=0&k=20&c=BW0hUt675ucBfnmVCCq9fmVhwrJWyYKYbColksH0AwM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  5. Future Global Concerns </h1>
+                <ul>
+                    <li><b>Policy Changes:   </b> Addressing social inequality requires comprehensive policy changes at local, national, and global levels. Initiatives should focus on equitable access to healthcare, education, and economic opportunities to create a more just society.</li>
+                    <li> <b>Collective Action:    </b>Tackling global concerns in the post-pandemic world necessitates collaboration across borders. International cooperation is essential to address issues like vaccine distribution, economic recovery, and climate action.</li>
+                    
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>

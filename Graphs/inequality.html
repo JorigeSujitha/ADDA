@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Challenges: Social Inequality - 2024 vs 2030</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .chart-container {
+            width: 45%;
+            margin: 20px;
+        }
+        canvas {
+            max-width: 100%;
+        }
+        .chart-container {
+    width: 40%;  /* Reduce the width of the chart containers */
+    height: 400px;  /* Reduce the height */
+}
+    </style>
+</head>
+<body>
+
+<h1>Global Challenges Visualizations: Social Inequality</h1>
+
+<!-- Social Inequality -->
+<h2>7. Social Inequality</h2>
+<div class="container">
+    <div class="chart-container">
+        <h3>2024</h3>
+        <canvas id="socialInequalityPie2024"></canvas>
+        <canvas id="socialInequalityBar2024"></canvas>
+        <canvas id="socialInequalityArea2024"></canvas>
+    </div>
+    <div class="chart-container">
+        <h3>2030</h3>
+        <canvas id="socialInequalityPie2030"></canvas>
+        <canvas id="socialInequalityBar2030"></canvas>
+        <canvas id="socialInequalityArea2030"></canvas>
+    </div>
+</div>
+
+<script>
+    // Social Inequality Data for 2024 and 2030
+    const socialInequalityData2024 = {
+        labels: ['Income Inequality', 'Education Access', 'Healthcare Access', 'Gender Disparity', 'Racial Inequality'],
+        datasets: [{
+            data: [35, 20, 25, 10, 10],
+            backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF']
+        }]
+    };
+
+    const socialInequalityData2030 = {
+        labels: ['Income Inequality', 'Education Access', 'Healthcare Access', 'Gender Disparity', 'Racial Inequality'],
+        datasets: [{
+            data: [30, 25, 20, 15, 10],
+            backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF']
+        }]
+    };
+
+    // Pie chart for Social Inequality
+    new Chart(document.getElementById('socialInequalityPie2024'), {
+        type: 'pie',
+        data: socialInequalityData2024
+    });
+
+    new Chart(document.getElementById('socialInequalityPie2030'), {
+        type: 'pie',
+        data: socialInequalityData2030
+    });
+
+    // Bar chart for Social Inequality
+    new Chart(document.getElementById('socialInequalityBar2024'), {
+        type: 'bar',
+        data: {
+            labels: socialInequalityData2024.labels,
+            datasets: [{
+                label: '2024 Data',
+                data: socialInequalityData2024.datasets[0].data,
+                backgroundColor: '#36A2EB'
+            }]
+        }
+    });
+
+    new Chart(document.getElementById('socialInequalityBar2030'), {
+        type: 'bar',
+        data: {
+            labels: socialInequalityData2030.labels,
+            datasets: [{
+                label: '2030 Data',
+                data: socialInequalityData2030.datasets[0].data,
+                backgroundColor: '#FF6384'
+            }]
+        }
+    });
+
+    // Area chart for Social Inequality
+    new Chart(document.getElementById('socialInequalityArea2024'), {
+        type: 'line',
+        data: {
+            labels: socialInequalityData2024.labels,
+            datasets: [{
+                label: '2024 Data',
+                data: socialInequalityData2024.datasets[0].data,
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                borderColor: 'rgba(54, 162, 235, 1)',
+                fill: true
+            }]
+        }
+    });
+
+    new Chart(document.getElementById('socialInequalityArea2030'), {
+        type: 'line',
+        data: {
+            labels: socialInequalityData2030.labels,
+            datasets: [{
+                label: '2030 Data',
+                data: socialInequalityData2030.datasets[0].data,
+                backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                borderColor: 'rgba(255, 99, 132, 1)',
+                fill: true
+            }]
+        }
+    });
+
+</script>
+</body>
+</html>

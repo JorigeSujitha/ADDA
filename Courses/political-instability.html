@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Political-Instability</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Political-Instability
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Political-Instability</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/2158697544/photo/the-inscription-this-is-truth-made-in-red-pencil-and-the-judges-gavel.jpg?s=612x612&w=0&k=20&c=LJbiq5-rEVNLUmoU5wDFly9dCnnPsALOo4NP9zoaU5w=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Political instability poses significant threats to societal cohesion and governance. It often arises from a combination of factors such as economic disparity, corruption, social unrest, and external influences. When citizens lose faith in their government due to perceived injustices or inadequate responses to pressing issues, it can lead to widespread protests, civil disobedience, or even violent uprisings.  </p>
+
+                <p>The consequences of political instability extend beyond national borders, often resulting in regional unrest and insecurity. Countries experiencing internal strife may struggle to maintain control over their territories, leading to humanitarian crises and increased migration as people flee conflict zones. </p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One fact about political instability is that it often leads to economic downturns; research shows that countries experiencing political turmoil can see their GDP growth decrease significantly, sometimes by as much as 2-3% annually, due to uncertainty and reduced investor confidence.</p>
+        </div>
+
+        <h2>Effects of Political-Instability</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Political instability is already having visible effects on societies around the world. Some of these impacts include:</p>
+                <ul>
+                    <li>Economic Decline: Political unrest often leads to reduced investment, lower economic growth, and increased unemployment rates.</li>
+                    <li>Social Unrest: Heightened tensions can result in protests, riots, and civil disorder, destabilizing communities and eroding social cohesion.</li>
+                    <li>Migration Crises: Political instability can force individuals to flee their home countries, leading to an influx of refugees and increased pressure on neighboring nations.</li>
+                    <li>Human Rights Violations: In times of political turmoil, governments may resort to repression, resulting in human rights abuses, including censorship and violence against dissidents.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1832201832/photo/close-up-image-of-judge-gavel-and-text-sanctions.jpg?s=612x612&w=0&k=20&c=3En8O3LKohs44ukb36DClXr77ZG6vevwVOpFyT-qeXM=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/972086772/photo/concept-of-corporate-business-collapse.jpg?s=612x612&w=0&k=20&c=J20JgR3WJ9QjaOvw6EdjVsOeHjh4IquI5V1MHZkr_DI=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  1. Economic Decline</h1>
+                <ul>
+                    <li><b>Reduced Foreign Investment:</b> nvestors tend to avoid politically unstable regions due to the uncertainty and risk of loss.</li>
+                    <li> <b>Decreased Economic Growth:</b>Political instability often leads to slower economic growth and development, hampering job creation.</li>
+                    <li><b>Increased Unemployment Rates:</b>Businesses may shut down or relocate, resulting in higher unemployment rates.</li>
+                    <li><b>Inflation and Currency Devaluation:  </b>Political unrest can lead to hyperinflation and a drop in currency value, making goods more expensive.</li>
+                    <li><b>Destruction of Infrastructure: </b>Civil unrest can damage infrastructure, requiring significant funds for reconstruction and hindering economic activities.</li>
+                  
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Social Unrest</h1>
+                <ul>
+                    <li><b>  Protests and Demonstrations: </b> Citizens may take to the streets to voice grievances, which can escalate into violence.</li>
+                    <li><b>Civil Disorder and Riots:  </b>Heightened tensions can lead to riots, creating an unsafe environment and disrupting daily life</li>
+                    <li><b>  Increased Polarization: </b>Political instability can deepen divisions among social and ethnic groups, exacerbating tensions.</li>
+                    <li><b>Public Distrust in Authorities: </b>Continuous unrest erodes trust in government institutions and public officials.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1368598861/photo/a-dirty-disheveled-woman-holds-a-cardboard-sign-with-the-text-homeless-defocused-background.jpg?s=612x612&w=0&k=20&c=6uFLFZBmwWsr18y-LYAmviAS6V9QEGoyYr7hfE7H51I=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/951467182/photo/travel-destination-air-transportation-american-cities.jpg?s=612x612&w=0&k=20&c=a9js-gnpIydkqcQvKab3bjfVfJfvB7XKBZApnIn6558=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  3. Migration Crises</h1>
+                <ul>
+                    <li><b>Forced Displacement:  </b>People may be compelled to leave their homes due to violence or persecution, resulting in refugee crises.</li>
+                    <li> <b>Strain on Neighboring Countries:  </b>Countries receiving refugees may face economic and social strain, leading to additional tensions.</li>
+                    <li><b>Cultural Conflicts: </b>An influx of migrants can lead to cultural clashes and social tensions in host countries.</li>
+                    <li><b>Increased Humanitarian Needs: </b>Displaced populations often require immediate humanitarian assistance, stretching resources thin.</li>
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1>  4. Human Rights Violations</h1>
+                <ul>
+                    <li><b> Suppression of Free Speech:   </b> Political instability can lead to increased censorship and suppression of dissenting voices.</li>
+                   
+                    <li><b>Violence Against Protesters: </b> Authorities may respond to unrest with excessive force, leading to injuries and fatalities.</li>
+                    <li><b> Detention of Political Opponents:  </b>Governments may arrest or detain activists and opposition leaders without due process.</li>
+                    <li><b>  Targeting Vulnerable Groups: </b> Political instability often leads to discrimination and violence against marginalized communities.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1162518141/photo/word-verdict-composed-of-wooden-dices.jpg?s=612x612&w=0&k=20&c=k1cFbzzDYC5yNI-qgNKoaODkci6ikS5xH_K-5Dayv20=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1311270680/photo/crime-scene-tape-over-blood-stain.jpg?s=612x612&w=0&k=20&c=HghHbYpEucOk4KW7etFmR-CeUGk-dmtfrIVTYUvGnPM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  5. Increased Violence and Crime</h1>
+                <ul>
+                    <li><b>Rise in Gang Activity: </b> Political instability can create a power vacuum that allows gangs to thrive and engage in criminal activities.</li>
+                    <li> <b>Increase in Armed Conflicts:  </b>Unrest can escalate into armed conflicts, leading to significant loss of life and destruction.</li>
+                    <li><b>Human Trafficking:</b>Instability can create environments conducive to human trafficking, as law enforcement may weaken.</li>
+                    <li><b>Psychological Trauma:  </b>Communities affected by violence often experience long-term psychological impacts, affecting social cohesion.</li>
+                    
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>
