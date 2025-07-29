@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Energy Prediction 2030</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div style="width: 50%; margin: auto; padding-top: 50px;">
+        <canvas id="solarEnergyChart"></canvas>
+    </div>
+
+    <script>
+        // Predicted data for solar energy usage in 2030
+        const solarEnergyData = {
+            labels: ['Used Solar Energy', 'Remaining Solar Energy'],
+            datasets: [{
+                data: [85, 15], // 85% used, 15% remaining
+                backgroundColor: [
+                    'rgba(255, 99, 132, 0.2)', // Light red for used energy
+                    'rgba(75, 192, 192, 0.2)'  // Light green for remaining energy
+                ],
+                borderColor: [
+                    'rgba(255, 99, 132, 1)', // Dark red for used energy
+                    'rgba(75, 192, 192, 1)'  // Dark green for remaining energy
+                ],
+                borderWidth: 1
+            }]
+        };
+
+        // Configuration options for the pie chart
+        const config = {
+            type: 'pie',
+            data: solarEnergyData,
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    title: {
+                        display: true,
+                        text: 'Predicted Solar Energy Usage in 2030'
+                    }
+                }
+            },
+        };
+
+        // Render the chart when the window loads
+        window.onload = function() {
+            const ctx = document.getElementById('solarEnergyChart').getContext('2d');
+            new Chart(ctx, config);
+        };
+    </script>
+</body>
+</html>

@@ -157,9 +157,9 @@
         <nav>
             <ul class="nav-links">
                 <button type="button" class="btn btn-outline-primary">Home</button>
-                <button type="button" class="btn btn-outline-primary">Services</button>
-                <button type="button" class="btn btn-outline-primary">Features</button>
-                <button type="button" class="btn btn-outline-primary">Contact Us</button>
+                <button type="button" class="btn btn-outline-primary" id="services">Services</button>
+                <button type="button" class="btn btn-outline-primary" id="features">Features</button>
+                <button type="button" class="btn btn-outline-primary" id="contactUs">Contact Us</button>
             </ul>
         </nav>
     </header>
@@ -171,23 +171,23 @@
             </div>
             <div class="nav-scroll" id="nav-scroll">
                 <div class="nav-links">
-                    <a href="#climate-change">Climate Change</a>
-                    <a href="#resource-scarcity">Resource Scarcity</a>
-                    <a href="#biodiversity-loss">Biodiversity Loss</a>
-                    <a href="#global-health">Global Health Pandemics</a>
-                    <a href="#cybersecurity">Cybersecurity Threats</a>
-                    <a href="#ai-ethics">Artificial Intelligence Ethics</a>
-                    <a href="#social-inequality">Social Inequality</a>
-                    <a href="#political-instability">Political Instability</a>
-                    <a href="#migration">Migration and Displacement</a>
-                    <a href="#aging-population">Aging Population</a>
-                    <a href="#automation">Automation and Job Loss</a>
-                    <a href="#energy-transition">Global Energy Transition</a>
-                    <a href="#food-security">Food Security</a>
-                    <a href="#mental-health">Mental Health Crisis</a>
-                    <a href="#global-poverty">Global Poverty</a>
-                    <a href="#geopolitical-tensions">Geopolitical Tensions</a>
-                    <a href="#space-exploration">Space Exploration and Militarization</a>
+                    <a id="g1">Climate Change</a>
+                    <a id="g2">Resource Scarcity</a>
+                    <a id="g3">Biodiversity Loss</a>
+                    <a id="g4">Global Health Pandemics</a>
+                    <a id="g5">Cybersecurity Threats</a>
+                    <a id="g6">Artificial Intelligence Ethics</a>
+                    <a id="g7">Social Inequality</a>
+                    <a id="g8">Political Instability</a>
+                    <a id="g9">Migration and Displacement</a>
+                    <a id="g10">Aging Population</a>
+                    <a id="g11">Automation and Job Loss</a>
+                    <a id="g12">Global Energy Transition</a>
+                    <a id="g13">Food Security</a>
+                    <a id="g14">Mental Health Crisis</a>
+                    <a id="g15">Global Poverty</a>
+                    <a id="g16">Geopolitical Tensions</a>
+                    <a id="g17">Space Exploration and Militarization</a>
                 </div>
             </div>
         </div>
@@ -204,37 +204,136 @@
             </div>
         </div>
     </div>
-<!-- Footer -->
-<div class="footer">
-    <div class="footer-content">
-        <p>&copy; SDGs in the classroom. All rights reserved.</p>
-        <p>Empower Today  , Sustain Tomorrow!</p>
-        
-        <div class="footer-links">
-            <a href="contactUs.html" style="color: white; text-decoration: underline; margin-right: 15px;" >Contact Us</a>
-            <a href="AboutUs.html" style="color: white; text-decoration: underline; margin-right: 15px;" >About Us</a>
-            <a href="FAQs.html" style="color: white; text-decoration: underline; margin-right: 15px;" >FAQs</a>
-            <a href="TermsAndConditions.html" style="color: white; text-decoration: underline;" >Terms and Conditions</a>
+    
+    <!-- Footer -->
+    <div class="footer">1`
+        <div class="footer-content">
+            <p>&copy; SDGs in the classroom. All rights reserved.</p>
+            <p>Empower Today, Sustain Tomorrow!</p>
+            <div class="footer-links">
+                <a href="contactUs.html" style="color: white; text-decoration: underline; margin-right: 15px;">Contact Us</a>
+                <a href="AboutUs.html" style="color: white; text-decoration: underline; margin-right: 15px;">About Us</a>
+                <a href="TermsAndConditions.html" style="color: white; text-decoration: underline;">Terms and Conditions</a>
+            </div>
+        </div>
+        <div class="social-media">
+            <h4>Follow Us:</h4>
+            <a href="https://facebook.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://twitter.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com" style="color: white; margin-right: 10px;">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://linkedin.com" style="color: white;">
+                <i class="fab fa-linkedin"></i>
+            </a>
         </div>
     </div>
 
-    <div class="social-media">
-        <h4>Follow Us:</h4>
-        <a href="https://facebook.com" style="color: white; margin-right: 10px;">
-            <i class="fab fa-facebook"></i>
-        </a>
-        <a href="https://twitter.com" style="color: white; margin-right: 10px;">
-            <i class="fab fa-twitter"></i>
-        </a>
-        <a href="https://instagram.com" style="color: white; margin-right: 10px;">
-            <i class="fab fa-instagram"></i>
-        </a>
-        <a href="https://linkedin.com" style="color: white;">
-            <i class="fab fa-linkedin"></i>
-        </a>
-    </div>
-</div>
     <script>
+        const services = document.getElementById("services");
+        services.addEventListener("click", () => {
+            location.href = "services.html";
+        });
+
+        const contactUs = document.getElementById("contactUs"); // Corrected ID
+        contactUs.addEventListener("click", () => {
+            location.href = "contactus.html"; // Ensure this matches the href in the footer
+        });
+
+        const features = document.getElementById("features");
+        features.addEventListener("click", () => {
+            location.href = "features.html";
+        });
+
+        const g1 = document.getElementById("g1");
+        g1.addEventListener("click", () => {
+            location.href = "Courses/climate-change.html";
+        });
+
+        const g2 = document.getElementById("g2");
+        g2.addEventListener("click", () => {
+            location.href = "Courses/resource-scarcity.html";
+        });
+
+        const g3 = document.getElementById("g3");
+        g3.addEventListener("click", () => {
+            location.href = "Courses/biodiversity-loss.html";
+        });
+
+        const g4 = document.getElementById("g4");
+        g4.addEventListener("click", () => {
+            location.href = "Courses/global-health-pandemics.html";
+        });
+
+        const g5 = document.getElementById("g5");
+        g5.addEventListener("click", () => {
+            location.href = "Courses/cybersecurity-threats.html";
+        });
+
+        const g6 = document.getElementById("g6");
+        g6.addEventListener("click", () => {
+            location.href = "Courses/ai-ethics.html";
+        });
+
+        const g7 = document.getElementById("g7");
+        g7.addEventListener("click", () => {
+            location.href = "Courses/social-inequality.html";
+        });
+
+        const g8 = document.getElementById("g8");
+        g8.addEventListener("click", () => {
+            location.href = "Courses/political-instability.html";
+        });
+
+        const g9 = document.getElementById("g9");
+        g9.addEventListener("click", () => {
+            location.href = "Courses/migration-displacement.html";
+        });
+
+        const g10 = document.getElementById("g10");
+        g10.addEventListener("click", () => {
+            location.href = "Courses/aging-population.html";
+        });
+
+        const g11 = document.getElementById("g11");
+        g11.addEventListener("click", () => {
+            location.href = "Courses/automation-job-loss.html";
+        });
+
+        const g12 = document.getElementById("g12");
+        g12.addEventListener("click", () => {
+            location.href = "Courses/global-energy-transition.html";
+        });
+
+        const g13 = document.getElementById("g13");
+        g13.addEventListener("click", () => {
+            location.href = "Courses/food-security.html";
+        });
+
+        const g14 = document.getElementById("g14");
+        g14.addEventListener("click", () => {
+            location.href = "Courses/mental-health-crisis.html";
+        });
+
+        const g15 = document.getElementById("g15");
+        g15.addEventListener("click", () => {
+            location.href = "Courses/global-poverty.html";
+        });
+
+        const g16 = document.getElementById("g16");
+        g16.addEventListener("click", () => {
+            location.href = "Courses/geopolitical-tensions.html";
+        });
+
+        const g17 = document.getElementById("g17");
+        g17.addEventListener("click", () => {
+            location.href = "Courses/space-exploration.html";
+        });
+
         const menu = document.getElementById("menu");
         menu.addEventListener("click", () => {
             location.href = "AsideHeading.html";
@@ -248,22 +347,6 @@
         const gameStart = document.getElementById("gameStart");
         gameStart.addEventListener("click", () => {
             location.href = "game1.html";
-        });
-
-        document.getElementById('scroll-left').addEventListener('click', function() {
-            document.getElementById('nav-scroll').scrollBy({
-                top: 0,
-                left: -100,
-                behavior: 'smooth'
-            });
-        });
-
-        document.getElementById('scroll-right').addEventListener('click', function() {
-            document.getElementById('nav-scroll').scrollBy({
-                top: 0,
-                left: 100,
-                behavior: 'smooth'
-            });
         });
 
         document.querySelector('.search-bar button').addEventListener('click', function() {

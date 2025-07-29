@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Energy Usage in 2024</title>
+    <!-- Include Chart.js from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Container for the chart -->
+    <div style="width: 50%; margin: auto; padding-top: 50px;">
+        <!-- Canvas element where the chart will be rendered -->
+        <canvas id="solarEnergyChart"></canvas>
+    </div>
+
+    <!-- JavaScript to configure and render the chart -->
+    <script>
+        // Example data for solar energy usage in 2024
+        const solarEnergyData = {
+            labels: ['Used Solar Energy', 'Remaining Solar Energy'], // Categories for the pie chart
+            datasets: [{
+                data: [70, 30], // Example values: 70% used, 30% remaining
+                backgroundColor: [ // Colors for each slice of the pie chart
+                    'rgba(255, 99, 132, 0.2)', // Light red for used energy
+                    'rgba(75, 192, 192, 0.2)'  // Light green for remaining energy
+                ],
+                borderColor: [ // Border colors for each slice of the pie chart
+                    'rgba(255, 99, 132, 1)', // Dark red for used energy
+                    'rgba(75, 192, 192, 1)'  // Dark green for remaining energy
+                ],
+                borderWidth: 1 // Width of the borders around each slice
+            }]
+        };
+
+        // Configuration options for the pie chart
+        const config = {
+            type: 'pie', // Type of chart
+            data: solarEnergyData, // Data to display
+            options: {
+                responsive: true, // Make the chart responsive
+                plugins: {
+                    legend: {
+                        position: 'top', // Position of the legend
+                    },
+                    title: {
+                        display: true, // Display the chart title
+                        text: 'Solar Energy Usage in 2024' // Chart title text
+                    }
+                }
+            },
+        };
+
+        // Render the chart when the window loads
+        window.onload = function() {
+            const ctx = document.getElementById('solarEnergyChart').getContext('2d'); // Get the 2D context of the canvas
+            new Chart(ctx, config); // Create and render the chart
+        };
+    </script>
+</body>
+</html>

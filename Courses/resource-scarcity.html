@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource-scarcity</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            text-align: center;
+            color: #007bff;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .content img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1);
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .content img:hover {
+            transform: scale(1.1);
+        }
+
+        .text-block {
+            justify-content: center;
+            animation: fadeIn 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            line-height: 1.5;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .fact-box {
+            background-color: #00c853;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            animation: slideInLeft 1s ease-in-out;
+            font-size: 1.8rem;
+        }
+
+        .fact-box h3 {
+            margin: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .image-animation {
+            position: relative;
+        }
+
+        .image-animation img {
+            animation: zoomIn 1s;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.05);
+            }
+        }
+
+        footer {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .scroll-btn.show {
+            display: block;
+        }
+
+        .image-group {
+            display: grid;
+            gap: 30px;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+      Resource-scarcity
+    </header>
+
+    <div class="container">
+        <h2>The Threat of Resource-scarcity</h2>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/878195918/photo/business-graph.jpg?s=612x612&w=0&k=20&c=QqVq0owqiR18Mz5D8Dm4Utfc1E2JFn2Ty1QHP3L9h_4=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <p>Resource scarcity refers to the limited availability of essential resources such as water, food, energy, and raw materials in relation to the demands of a growing global population. As natural resources become depleted or harder to access, it creates challenges for economies and societies, potentially driving up prices and fueling competition for what remains. </p>
+
+                <p>The effects of resource scarcity extend beyond immediate shortages, as they can destabilize economies, trigger conflicts, and hinder sustainable development. For instance, water and energy shortages can threaten food production, disrupt industries, and worsen public health crises. Moreover, developing countries often bear the brunt of scarcity due to their limited technological and financial capacity to mitigate the impacts.</p>
+            </div>
+
+        </div>
+
+        <div class="fact-box">
+            <h3>Did You Know?</h3>
+            <p>One fact about resource scarcity is that by 2025, an estimated 1.8 billion people will be living in regions with absolute water scarcity, and two-thirds of the world's population could face water stress, highlighting the critical nature of water as a finite resource.</p>
+        </div>
+
+        <h2>Effects of Resource-scarcity</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <p>Resource scarcity is already having significant effects on societies worldwide. Some of these impacts include:</p>
+                <ul>
+                    <li>Increased competition for essential resources, such as water, food, and energy, leading to rising prices and potential conflicts between nations or communities.</li>
+                    <li>Disruptions in agricultural production, as shortages of water and arable land impact food security, especially in regions vulnerable to droughts and climate change</li>
+                    <li>Strain on industries reliant on raw materials, forcing companies to innovate or seek alternative resources, which can affect global supply chains and economic stability.</li>
+                    <li>Environmental degradation and biodiversity loss, as over-extraction and mismanagement of natural resources damage ecosystems and threaten species survival.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/175488243/photo/dried-up-mud-at-a-watering-hole.jpg?s=612x612&w=0&k=20&c=4TdxOUYy8DyovPGtOcQDEO1ZqF0vIsNhecOk8s226QI=" alt="Effects of Climate Change">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/490400140/photo/hands-of-african-children-cupped-under-tap-drinking-water-malnutrition.jpg?s=612x612&w=0&k=20&c=rjQpRQi2ZMz1epgE2ikjGG5_2WHGD9-Yb6n_DiY--ps=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>  1. Water Shortages</h1>
+                <ul>
+                    <li><b>Health Risks :</b> Increased incidence of heat related illnesses and mortality.</li>
+                    <li> <b>Economic Impact : </b>Reduced agricultural yields and outdoor labor productivity.</li>
+                    <li><b>Economic Impact : </b>Reduced agricultural yields and outdoor labor productivity.</li>
+                    <li><b>Feedback Mechanisms : </b>Thawing permafrost releasing more greenhouse gases.</li>
+                    <li><b>Wildfires : </b>Greater risk and intensity of wildfires due to higher temperatures.</li>
+                    <li><b>Increased Energy Demand : </b>Higher cooling requirements leading to energy shortages</li>
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 2. Food Insecurity
+                </h1>
+                <ul>
+                    <li><b>  Hunger and Malnutrition:</b> Increased rates of hunger, particularly in developing regions.</li>
+                    <li><b>Economic Pressure: </b>Rising global food prices, causing inflation and economic instability.</li>
+                    <li><b>  Political Instability: </b>Food shortages can trigger social unrest, protests, and political instability.</li>
+                    <li><b>Trade Imbalances: </b>Import-reliant countries face difficulties securing food, leading to trade disruptions.</li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/1729238342/photo/problems-with-agricultural-products-egg-shortage-food-shortage-food-crisis-on-table.jpg?s=612x612&w=0&k=20&c=knBnT1Y9E4x-1F_0nnZ-Bz5WmNRvcz0ih9btXBEetpY=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1617633127/photo/crude-oil-tank-on-stack-coin-as-price-chart-graph-rising-up-and-pump-jack-on-grey-background.jpg?s=612x612&w=0&k=20&c=fu3d6P6Vq5k4Uw4el6-H3XwZGjW01co9xVHLtnC4EBM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1> 3. Energy Shortages
+                </h1>
+                <ul>
+                    <li><b>Power Outages:  </b>  Increased frequency of blackouts and brownouts due to overuse or depleted energy sources.</li>
+                    <li> <b>Economic Slowdown: </b>Limited energy availability restricts industrial output and economic growth.</li>
+                    <li><b>Increased Costs:  </b> Rising prices for energy resources, especially fossil fuels and electricity</li>
+                    <li><b>Energy Insecurity:   </b>Nations dependent on energy imports may face vulnerability and geopolitical risks.</li>
+                
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-block">
+                <h1> 4. Raw Material Scarcity</h1>
+                <ul>
+                    <li><b>Higher Manufacturing Costs: </b>  Increased cost of production as raw materials like metals, minerals, and wood become scarce.
+                    </li>
+                    <li><b>Supply Chain Disruptions: </b>Shortages in key materials can halt or delay production across industries.</li>
+                    <li><b>   Innovation Pressure: </b>Need for new technologies to recycle or substitute materials in manufacturing.</li>
+                    <li><b>  Global Competition:  </b>Rising competition among nations and corporations for access to limited raw materials.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="image-animation">
+                <img src="https://media.istockphoto.com/id/490224444/photo/collecting-resinr-on-tree-in-knuckles-range-sri-lanka.jpg?s=612x612&w=0&k=20&c=Xho5dQex5WBPUm4vczLZfTF6PrQyu_1EEdQYAWMp7lk=" alt="Melting Icecaps">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="image-group">
+                <!-- First Image -->
+                <div class="image-animation">
+                    <img src="https://media.istockphoto.com/id/1179600303/photo/climate-change-and-children-future.jpg?s=612x612&w=0&k=20&c=GWOKxTErNJeQ6NZ1V0B4HHVKoTadhvuwNHPVHUsS3cM=" alt="Climate Change Image">
+                </div>
+               
+            </div>
+
+            <div class="text-block">
+                <h1>5. Environmental Degradation
+                </h1>
+                <ul>
+                    <li><b>Deforestation:</b> Overextraction of timber and conversion of forests to farmland depletes natural habitats.</li>
+                    <li> <b>Biodiversity Loss:</b>Overexploitation of natural resources leads to species extinction and ecosystem collapse.</li>
+                    <li><b>Soil Erosion:  </b>Unsustainable farming and mining practices degrade the soil, reducing its fertility and agricultural potential.</li>
+                    <li><b>Climate Change:   </b>Depletion of carbon sinks like forests exacerbates global warming and weather extremes.</li>
+                   
+                    
+
+                </ul>
+            
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SDGs Awareness Initiative. All rights reserved.</p>
+    </footer>
+
+    <button class="scroll-btn" id="scrollTopBtn" onclick="scrollToTop()">&#8679;</button>
+
+    <script>
+        // Scroll-to-top button functionality
+        window.onscroll = function () {
+            let scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>
